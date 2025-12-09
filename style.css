@@ -1,0 +1,443 @@
+
+/* Estilos por defecto (móvil primero) */
+.container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Cuando el ancho de la pantalla sea superior a 768px, aplica estos estilos */
+@media (min-width: 768px) {
+    .container {
+        width: 75%;
+        margin: 0 auto;
+    }
+}
+
+body {
+	background-color: #420000;
+	font-family: Almendra;
+}
+
+ .logo {
+	width: 100%;
+	position: responsive;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+#bar {
+	position: fixed;
+	float: left;
+	height: 100%;
+	width: 20%;
+	border: 2px solid rgb(49, 2, 2);
+	background-color: #B4B4B4;
+	text-align: center;
+	padding: 8px;
+	font-size: 23px;
+	margin-top: -20px;
+}
+
+nav {
+	text-align: center;
+	padding: 4px;
+	font-weight: lighter;
+	position: fixed;
+	width: 17%;
+	height: auto;
+	letter-spacing: 3px;
+	overflow: hidden;
+}
+
+nav ul li {
+	list-style-type: none;
+	position: auto;
+	text-align: center;
+	padding: 15px;
+	font-weight: lighter;
+
+}
+
+nav a {
+	color: black;
+	text-decoration: none;
+}
+
+nav a:hover {
+	color: #6B1111;
+}
+
+nav a:visited {}
+
+#nav2 {
+	position: fixed;
+	float: right;
+	width: 17%;
+	height: auto;
+	margin-top: -20px;
+	margin-right: 1px;
+	margin-left: 81.5%;
+	padding-top: 3px;
+	padding-bottom: 3px;
+	background-color: #B4B4B4;
+	border: 2px solid rgb(49, 2, 2);
+	text-align: center;
+	font-size: 23px;
+
+}
+
+.rsogen {
+	width: 83px;
+	height: 83px;
+	margin: 7px;
+	padding-right: 20px;
+	padding-left: 20px;
+}
+
+
+
+#body {
+	position: center;
+	width: 57%;
+	height: auto;
+	margin-top: 2%;
+	margin-right: 27%;
+	margin-left: 22%;
+	background-color: #B4B4B4;
+	padding: 20px;
+	border: 2px solid rgb(49, 2, 2);
+	font-size: 17px;
+	overflow: 	hidden;
+}
+
+#DPRbdTitle {
+	position: absolute;
+	margin-top: -13px;
+	margin-left: 12%;
+	width: 32.5%;
+	text-align: center;
+}
+
+main a {
+	color: #9C3A3A;
+	text-decoration: none;
+}
+
+main a:hover {
+	color: #6B1111;
+}
+
+#bdSup {
+	margin-top: 10%;
+	margin-right: 1%;
+	text-align: justify;
+	border-bottom: 2px solid white;
+}
+
+#bdSupBib {
+	margin-top: 10%;
+	margin-right: 1%;
+	text-align: left;
+	line-height: 1.5;
+}
+
+#bdUpRight {
+	position: static;
+	width: 25%;
+	float: left;
+	margin-top: 0px;
+	margin-right: .9%;
+	padding-top: 30px;
+	padding-bottom: 40px;
+	padding-right: 10px;
+	padding-left: 8px;
+	letter-spacing: 1px;
+	border-right: 2px solid white;
+}
+ main li {
+ 	list-style-type: circle;
+ }
+
+#bdUpCenter {
+	position: static;
+	margin-top: -18px;
+	margin-left: 14.5%;
+	float: center;
+}
+
+.imgbdCenter {
+	width: 45%;
+	padding-top: 10px;
+	padding-bottom: 6px;
+	margin-bottom: .5%;
+	margin-left: 10px;
+}
+figcaption {
+	font-size: 50%;
+	position: auto;
+	margin-top: -10px;
+}
+
+#bdUpLeft {
+	position: static;
+	float: right;
+	width: 30%;
+	height: 200px;
+	margin-top: -38%;
+	margin-right: 1%;
+	margin-bottom: 25px;
+	border: 4px dashed white;
+	background-color: #CDCDCD;
+	text-align: center;
+	box-shadow: 10px 10px 0px 0px rgba(0, 0, 0, 0.4);
+}
+
+#bdDownLeft {
+	position: responsive;
+	width: 55%;
+	margin-top: -1%;
+	margin-bottom: 10px;
+	margin-left: 1px;
+	padding: 4px;
+	border-top: 2px solid white;
+}
+
+#bdDownRight {
+	position: responsive;
+	margin-top: -68%;
+	margin-bottom: 20px;
+	margin-left: 60%;
+}
+
+.imgbdDown {
+	width: 95%;
+	margin-top: auto;
+	margin-bottom: 10px;
+}
+
+#SupCenter {
+	margin-top: 1%;
+	margin-right: 1%;
+	text-align: justify;
+}
+
+#FirstSideDPR {
+	margin-right: 2%;
+	position: static;
+	float: left;
+	width: 40%;
+	text-align: justify;
+}
+
+#FirstSideDPRCream {
+	margin-top: -2%;
+	margin-right: 2%;
+	margin-bottom: 0px;
+	position: static;
+	float: left;
+	width: 40%;
+	text-align: justify;
+}
+
+#FirstSideDPRArtic {
+	margin-top: -2%;
+	margin-right: 2%;
+	margin-bottom: 8.68px;
+	position: static;
+	float: left;
+	width: 40%;
+	text-align: justify;
+}
+
+#FirstSideGIF {
+	margin-top: 0.5%;
+	margin-right: 25%;
+	margin-bottom: 15px;
+	margin-left: 2%;
+	position: static;
+	float: right;
+	width: 31%;
+}
+
+#FirstSideGIFCream {
+	margin-top: 2%;
+	margin-right: 25%;
+	margin-bottom: 36.57px;
+	margin-left: 2%;
+	position: static;
+	float: right;
+	width: 31%;
+}
+
+#SecCenterIAN {
+	margin-top: 32%;
+	position: static;
+	text-align: justify;
+	float: center;
+	width: 98%;
+}
+
+#SecCenterDPR {
+	margin-top: 36%;
+	position: static;
+	text-align: justify;
+	float: center;
+	width: 98%;
+}
+
+#SecondSideGIF {
+	margin-top: 1%;
+	margin-bottom: 1%;
+	margin-left: 2%;
+	position: static;
+	float: left;
+	width: 31%;
+}
+
+#SecondSideDPR {
+	margin-top: -1%;
+	margin-right: 2%;
+	margin-bottom: 2%;
+	margin-left: 25%;
+	position: static;
+	float: right;
+	width: 40%;
+	text-align: justify;
+}
+
+#SecondSideGIFArtic {
+	margin-top: 1%;
+	margin-bottom: 20.23px;
+	margin-left: 2%;
+	position: static;
+	float: left;
+	width: 31%;
+}
+
+#SecondSideGIFCream {
+	margin-top: 1%;
+	margin-bottom: 2%;
+	margin-left: 2%;
+	position: static;
+	float: left;
+	width: 31%;
+}
+
+#h2 {
+	margin-top: 2%;
+	margin-left: 1%;
+	position: static;
+	float: center;
+	text-align: justify;
+	border-top: 2px solid white;
+}
+
+#SecondSideGIFLive {
+	margin-top: -1%;
+	margin-bottom: 37.68px;
+	margin-left: 2%;
+	position: static;
+	float: left;
+	width: 31%;
+}
+
+#SecondSideDPRLive {
+	margin-top: -5%;
+	margin-right: 2%;
+	margin-bottom: 1px;
+	margin-left: 25%;
+	position: static;
+	float: right;
+	width: 40%;
+	text-align: justify;
+}
+
+#ThirdCenter {
+	margin-top: 100px;
+	margin-right: 1%;
+	padding-top: 100px;
+	text-align: justify;
+	position: static;
+	float: center;
+}
+
+#IANholup {
+	margin-top: 35%;
+	position: static;
+	text-align: justify;
+	float: center;
+	width: 98%;
+	border-top: 2px solid white;
+}
+
+#IANvideoHolup {
+	margin-left: 13%;
+}
+
+#CreditedList {
+	margin-top: 2%;
+	margin-bottom: 2%;
+	position: static;
+	text-align: justify;
+	float: center;
+	width: 98%;
+}
+
+#DownCenterDPR {
+	margin-top: 2%;
+	position: static;
+	text-align: justify;
+	float: center;
+	width: 98%;
+	border-top: 2px solid white;
+}
+
+#Top3SongsDPR {
+	margin-top: 2%;
+	position: static;
+	width: 98%;
+	padding-bottom: 230px;
+	text-align: left;
+}
+
+.youtube {
+	width: 100%;
+	height: 200px;
+}
+
+.spotify {
+	width: 100%;
+	height: 200px;
+}
+
+#SongsYoutube {
+	width: 50%;
+	margin-top: 2%;
+	margin-left: -4%;
+	position: static;
+	float: left;
+}
+
+#SongsSpotify {
+	width: 50%;
+	margin-top: 5%;
+	margin-left: 2%;
+	position: static;
+	float: right;
+}
+
+.GIF {
+	width: 400px;
+}
+
+footer {
+	position: responsive;
+	top: auto;
+	width: 600;
+	height: auto;
+	text-align: center;
+	padding: 5px;
+	font-weight: bold;
+	background-color: rgba(0, 0, 0, 0.3);
+}
